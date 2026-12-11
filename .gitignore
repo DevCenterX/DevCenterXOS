@@ -1,0 +1,7 @@
+# Build output and local caches; upstream source files remain untouched.
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/build/
+**/out/
+**/target/
